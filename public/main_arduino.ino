@@ -16,11 +16,11 @@ OakOLED oled;
 MPU6050 mpu;
 
 // WiFi credentials
-const char *ssid = "Not yours";
-const char *password = "swathi234";
+const char *ssid = "-user-";
+const char *password = "-password-";
 
 // Backend server for AI queries
-const char *aiServer = "http://192.168.120.21:3000/ask-ai";
+const char *aiServer = "http://-ip-:3000/ask-ai";
 
 // NTP settings
 const char *ntpServer = "pool.ntp.org";
@@ -166,7 +166,7 @@ void sendSensorDataToAI(float hr, float spo2, float temp, int steps, String time
   {
     HTTPClient http;
     WiFiClient client;
-    http.begin(client, "http://192.168.120.21:3000/data");
+    http.begin(client, "http://-ip-:3000/data");
     http.addHeader("Content-Type", "application/json");
 
     StaticJsonDocument<256> doc;
