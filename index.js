@@ -14,7 +14,7 @@ app.use(bodyParser.json());
 app.use(express.static(path.join(__dirname, 'public')));
 
 
-const apikey = 'AIzaSyBa04JWbzwNo0pt0IBl8Ow5HLZsyDY6dKY';
+const apikey = '-your-gemini-api-key-';
 const genAI = new GoogleGenerativeAI(apikey);
 const model = genAI.getGenerativeModel({ model: 'gemini-2.0-flash' });
 console.log("Attempting to use API Key:",apikey); 
